@@ -1,0 +1,16 @@
+# Môi trường ảo & Cache Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# Cấu hình IDE PyCharm
+.idea/
+
+# Biến môi trường & API keys
+.env
+
+# File database chạy local
+*.db
+*.sqlite
+*.sqlite3
+browser_data*
