@@ -1,0 +1,16 @@
+# GUI và trình duyệt
+PyQt6
+PyQt6-WebEngine
+
+# Gemini API và biến môi trường
+google-genai
+python-dotenv
+
+# LangChain và chức năng RAG
+langchain>=1.0.0
+langchain-core
+langchain-openai
+langchain-text-splitters
+
+# Công cụ chuyển đổi icon PNG sang ICO
+Pillow
